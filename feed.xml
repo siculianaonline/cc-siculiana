@@ -6,6 +6,16 @@
     <description>Feed generato automaticamente dai contenuti CiviCam di Siculiana</description>
     <language>it-it</language>
     <item>
+      <title>VIDEO - CONSIGLIO COMUNALE DEL 21 NOVEMBRE 2026</title>
+      <link>https://siculiana.civicam.it/live16-Consiglio-Comunale-in-seduta-pubblica-sessione-ordinaria.html</link>
+      <guid isPermaLink="false">16</guid>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Video integrale della seduta del Consiglio Comunale di Siculiana, disponibile su CiviCam.</description>
+      <content:encoded><![CDATA[<img src="https://siculiana.civicam.it/lib/ente_283/images/default_poster.jpg?0" alt="Consiglio Comunale in seduta pubblica sessione ordinaria" /><br/><p>Video integrale della seduta del Consiglio Comunale di Siculiana, disponibile su CiviCam.</p><p><a href="https://siculiana.civicam.it/live16-Consiglio-Comunale-in-seduta-pubblica-sessione-ordinaria.html">Guarda il video integrale</a></p><p><a href="https://siculiana.civicam.it/?c=1">Vai al portale CiviCam di Siculiana</a></p>]]></content:encoded>
+      <enclosure url="https://siculiana.civicam.it/lib/ente_283/images/default_poster.jpg?0" type="image/jpeg" length="0" />
+      <media:thumbnail url="https://siculiana.civicam.it/lib/ente_283/images/default_poster.jpg?0" />
+    </item>
+    <item>
       <title>VIDEO - CONSIGLIO COMUNALE DEL 19 NOVEMBRE 2026</title>
       <link>https://siculiana.civicam.it/live15-Consiglio-Comunale-in-seduta-pubblica-sessione-ordinaria.html</link>
       <guid isPermaLink="false">15</guid>
@@ -112,16 +122,6 @@
       <pubDate>Thu, 11 Dec 2025 00:00:00 -0000</pubDate>
       <description>Video integrale della seduta del Consiglio Comunale di Siculiana, disponibile su CiviCam.</description>
       <content:encoded><![CDATA[<img src="https://siculiana.civicam.it/lib/ente_283/images/default_poster.jpg?0" alt="Consiglio Comunale in seduta pubblica sessione ordinaria" /><br/><p>Video integrale della seduta del Consiglio Comunale di Siculiana, disponibile su CiviCam.</p><p><a href="https://siculiana.civicam.it/live5-Consiglio-Comunale-in-seduta-pubblica-sessione-ordinaria.html">Guarda il video integrale</a></p><p><a href="https://siculiana.civicam.it/?c=1">Vai al portale CiviCam di Siculiana</a></p>]]></content:encoded>
-      <enclosure url="https://siculiana.civicam.it/lib/ente_283/images/default_poster.jpg?0" type="image/jpeg" length="0" />
-      <media:thumbnail url="https://siculiana.civicam.it/lib/ente_283/images/default_poster.jpg?0" />
-    </item>
-    <item>
-      <title>VIDEO - CONSIGLIO COMUNALE DEL 09 DICEMBRE 2025</title>
-      <link>https://siculiana.civicam.it/live4-Consiglio-Comunale-in-seduta-pubblica-sessione-ordinaria.html</link>
-      <guid isPermaLink="false">4</guid>
-      <pubDate>Tue, 09 Dec 2025 00:00:00 -0000</pubDate>
-      <description>Video integrale della seduta del Consiglio Comunale di Siculiana, disponibile su CiviCam.</description>
-      <content:encoded><![CDATA[<img src="https://siculiana.civicam.it/lib/ente_283/images/default_poster.jpg?0" alt="Consiglio Comunale in seduta pubblica sessione ordinaria" /><br/><p>Video integrale della seduta del Consiglio Comunale di Siculiana, disponibile su CiviCam.</p><p><a href="https://siculiana.civicam.it/live4-Consiglio-Comunale-in-seduta-pubblica-sessione-ordinaria.html">Guarda il video integrale</a></p><p><a href="https://siculiana.civicam.it/?c=1">Vai al portale CiviCam di Siculiana</a></p>]]></content:encoded>
       <enclosure url="https://siculiana.civicam.it/lib/ente_283/images/default_poster.jpg?0" type="image/jpeg" length="0" />
       <media:thumbnail url="https://siculiana.civicam.it/lib/ente_283/images/default_poster.jpg?0" />
     </item>
